@@ -1,0 +1,16 @@
+﻿# Arduino build & temporary files
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.a
+*.eep
+*.tmp
+
+# Windows system files
+Thumbs.db
+desktop.ini
+.DS_Store
